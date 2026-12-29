@@ -1,0 +1,14 @@
+# Problématique :
+
+Beaucoup de personnes ont du mal à gérer leur argent. Elles effectuent quotidiennement des achats sans savoir précisément :
+
+- Où part leur argent ?
+- Quelles catégories consomment le plus leur budget ?
+- Quels achats sont inhabituels ?
+- Combien peuvent-elles économiser ?
+- Comment évoluent leurs dépenses chaque mois ?
+
+# Notre solution :
+
+Développer une plateforme intelligente qui analyse les transactions financières, catégorise automatiquement les dépenses, détecte les comportements inhabituels et présente des recommandations dans un dashboard interactif.
+Le système utilisera le dirham marocain (MAD) comme devise principale.
